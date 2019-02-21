@@ -1,3 +1,4 @@
-Added Alexs and Cians private accounts to the project repository as collaborators.
 
-Support page was cloned from home page to test collaboration rights and differences made to differentiate pages.
+
+Github creator is a joint Github account between Alex and Cian. Both private accounts have been 
+added as collaborators and mkenirons has been added as a collaborator as the project mentor.
