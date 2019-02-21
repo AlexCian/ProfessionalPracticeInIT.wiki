@@ -1,9 +1,8 @@
 Welcome to the ProfessionalPracticeInIT wiki!
 
-First commit : home.html. 
+The project idea has been changed from HTML/CSS/JS to Angular/Firebase, so therefore all previous Wiki pages 
+will be edited/removed.
 
-We want to improve upon this in the coming week by adding CSS and some usable UI (week 5, 11th Feb). 
+Index for pages will be here : 
 
-Our goal by the end of the week is to have navigation between pages on our website and a suitable database of programs that are available to watch. 
-
-Updated 9th Feb 2019.
+<!-- Insert index page here -->
