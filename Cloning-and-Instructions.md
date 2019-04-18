@@ -55,8 +55,7 @@ git remote rm origin
 
 Mongoose = put this in URL
 
-https://api.mlab.com/api/1/databases/lab7/collections?apiKey=Vc-0mIrzV6TxVjYtBB9LpWTIRNkpcLLg
-Vc-0mIrzV6TxVjYtBB9LpWTIRNkpcLLg
+https://api.mlab.com/api/1/databases/lab7/collections?apiKey=YOURAPIKEY
 
 --------------------
 
