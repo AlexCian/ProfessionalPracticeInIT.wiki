@@ -45,7 +45,7 @@ C:\Users\G00347106\AppData\Roaming\npm\ng serve (- run in cmd after full path of
 
 <---- GitHub ---->
 
-git remote add origin https://github.com/moecherry99/MongoPro.git
+git remote add origin github URL
 
 git push -u origin master
 
