@@ -14,3 +14,6 @@ Items added through add to cart function.
 
 ## Support : 
 Send form button, FAQ for customers. 
+
+## Login + Signup : 
+Username and Password. Possibly a remember password button.
