@@ -8,3 +8,6 @@ http://freelancefolder.com/15-top-site-elements/
 
 Wiki designing. <br>
 https://guides.github.com/features/wikis/
+
+Embedding Video Trailers. <br>
+https://stackoverflow.com/questions/42439060/how-to-embed-a-youtube-video-in-angular2
