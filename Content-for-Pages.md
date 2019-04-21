@@ -1,16 +1,16 @@
 # Content and Layout
 
 ## Home : 
+All about the website itself.
+
+## Featured : 
 Featured items, embedded videos.
 
-## Page 1 : 
-Items to purchase, older items generally. Movies.
+## Movies : 
+Movies etc.
 
-## Page 2 : 
-TV shows, sitcoms, anything with several episodes. (Watch now)
-
-## Cart : 
-Items added through add to cart function.
+## Shop : 
+Items you can buy in the store.
 
 ## Support : 
 Send form button, FAQ for customers. 
