@@ -73,3 +73,8 @@ npm install -g firebase-tools
 firebase serve
 
 localhost:5000
+
+---------
+Canva for presentation
+
+https://www.canva.com/folder/VF:ALL_DESIGNS
