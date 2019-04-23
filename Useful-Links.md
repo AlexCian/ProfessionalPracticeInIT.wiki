@@ -14,3 +14,6 @@ https://stackoverflow.com/questions/42439060/how-to-embed-a-youtube-video-in-ang
 
 Mat Expansion Panel. <br>
 https://material.angular.io/components/expansion/overview
+
+Cart Designing. <br>
+https://demos.wijmo.com/5/Angular2/ShoppingCart/ShoppingCart/#/store
