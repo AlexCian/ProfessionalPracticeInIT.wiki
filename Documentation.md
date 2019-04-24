@@ -17,9 +17,9 @@ project which has no correlation to the idea of the current App. Can't be upload
 1st March 11:57pm : Wiki has been updated, index page link for Fire Base has been created and headers were added. Still in learning process of the Wiki so again it will be updated once more content has been added. 
 
 1st March 23:38pm : Noticed that when uploading to git (git push) the images and CSS file disappear. Updated a Wiki page to show how to counter this and show precautions. Please read the Wiki page named "Errors".
------------------------------
+
 WORK FOR NEXT WEEK (4th March)
------------------------------
+
 Get suitable user interface, try and read/write from firebase database if possible, if not just work on website itself and have some usable functions inside.
 
 Update 5th March 11:47pm : Work on link shown on "Useful Links" Wiki page to get a login application using FireBase for the two tier architecture.
@@ -27,9 +27,9 @@ Update 5th March 11:47pm : Work on link shown on "Useful Links" Wiki page to get
 12th March 19:47pm : Added two new pages to go on links up top, changed some pages and currently uploading these changes.
 (19:51pm) - all changed, CSS file hasn't been updated so no changes there.
 
--------------------------
+
 12th - 25th March : Tried to get Firebase Authentication working, some modules not complying with VS code as they are of an older version, may have to scrap Firebase idea and work with MLab instead (is already installed in project)
--------------------------
+
 25th March 22:54pm : Working on support page UI and layout.
 
 7th April 13:24pm : Fallen behind on project work due to other college work. Mainly research is being done as of now but on 12th of April work will pick up again and hopefully full UI will be finished in the week until the 19th. Finishing touches done on 19th-26th for simple extras to add to website.
