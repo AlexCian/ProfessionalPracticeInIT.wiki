@@ -11,7 +11,7 @@ Page 1 :
 
 Page 2 : 
 
-Page 3 : 
+Page 3 : [Movies](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-3)
 
 Page 4 : [Shop](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-4)
 
