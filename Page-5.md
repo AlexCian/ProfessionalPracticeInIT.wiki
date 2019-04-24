@@ -1,0 +1,3 @@
+# Support
+
+Page consisting of two div tags, one side contains a technical assistance area where you type in your email address and your message and send off to the support team. This is done using Mongoose/MongoDB. Info is retrieved on mLab site. Second half on right is a section containing FAQ (Frequently Asked Questions) so that if you have a problem, this is where the most common problems are sorted so you don't have to wait for the support team to send a reply back.
