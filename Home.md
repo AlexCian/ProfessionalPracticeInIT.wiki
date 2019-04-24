@@ -9,7 +9,7 @@ Index for pages will be here :
 
 Page 1 : 
 
-Page 2 : 
+Page 2 : [Featured](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-2)
 
 Page 3 : [Movies](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-3)
 
