@@ -15,5 +15,5 @@ Page 3 : [Movies](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page
 
 Page 4 : [Shop](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-4)
 
-Page 5 : [Home](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-5)
+Page 5 : [Support](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-5)
 
