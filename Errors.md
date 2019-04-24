@@ -6,6 +6,8 @@ Note : When uploading to git, when you --rebase the project some odd things appe
 
 2. The images disappear. Understandable considering they can't be uploaded to Git, so please keep a copy of all images and create a new folder in MainProject with these images inside if you have to git push anything.
 
+3. Could not get login and signup working with Firebase. Firebase idea has been ditched as not enough time left.
+
 ## Countering Errors
 
 To counter the CSS error, the CSS file has been added to the source code on Github.
