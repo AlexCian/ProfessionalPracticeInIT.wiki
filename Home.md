@@ -7,4 +7,13 @@ Index for pages will be here :
 
 <!-- Insert index page here -->
 
-[Fire Base](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Setting-up-Firebase-with-our-project!)
+Page 1 : 
+
+Page 2 : 
+
+Page 3 : 
+
+Page 4 : 
+
+Page 5 : [Home](https://github.com/AlexCian/ProfessionalPracticeInIT/wiki/Page-5)
+
