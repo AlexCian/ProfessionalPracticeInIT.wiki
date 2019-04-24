@@ -14,6 +14,3 @@ Items you can buy in the store.
 
 ## Support : 
 Send form button using mLab, FAQ for customers. 
-
-## Login + Signup : 
-Username and Password. Possibly a remember password button.
