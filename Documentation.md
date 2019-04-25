@@ -1,6 +1,6 @@
 # Documentation
 
-## Adapted from the main documentation.txt on home page of git project.
+## Adapted from text file on main page
 
 21st February : New Start Date as idea and technology of App have been changed. Fire Base and Angular will be used instead
 of HTML and JavaScript.
@@ -26,7 +26,6 @@ Update 5th March 11:47pm : Work on link shown on "Useful Links" Wiki page to get
 
 12th March 19:47pm : Added two new pages to go on links up top, changed some pages and currently uploading these changes.
 (19:51pm) - all changed, CSS file hasn't been updated so no changes there.
-
 
 12th - 25th March : Tried to get Firebase Authentication working, some modules not complying with VS code as they are of an older version, may have to scrap Firebase idea and work with MLab instead (is already installed in project)
 
@@ -59,18 +58,13 @@ viewers a bit of background into the creators of the website.
 
 23rd April 00:02pm : Home page UI finished, styling applied. 
 
------------------------------
----------FINAL WORK----------
------------------------------
+Final Work
 
 Text needs to be changed to home page and page will be complete. Possibly 
 some extra styling can be applied. Shop page needs to be created with shopping cart and Mongoose for button send on support page.
 Login Signup to be created if possible. 
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
------------------------------
 FINISH BY 26TH APRIL (4 DAYS)
------------------------------
 
 23rd April : Presentation needs to be completed, rough answers for questions that may be asked completed and Wiki topics on 
 learnonline to be added to Wiki. Code to be finished as well.
@@ -81,7 +75,21 @@ Work Remaining :
 
 Screencast (Alex)
 Shopping Cart (Cian)
-Background image (Cian)
-Homepage UI (Alex)
+Background image (Cian) DONE
+Homepage UI (Alex) DONE
 Wiki Design (Alex + Cian) DONE
-Logo (Cian)
+Logo (Cian) IN PROGRESS
+
+TIMELINE EXTENDED UNTIL 28TH APRIL
+
+24th April 16:25pm : Finished updating Wiki
+
+24th April 22:04pm : Homepage completely finished, background image working.
+
+Final work : Screencast, presentation, shopping cart/page, logo.
+
+25th April 14:17pm : Shopping cart page UI finished, not fully functioning. Future work would be add shop page and then 
+seperate cart page.
+
+25th April 21:22pm : Project fully complete. Cloned and ran successfully from other machine after installing npm 
+dependencies. Screencast and presentation are final work left.
