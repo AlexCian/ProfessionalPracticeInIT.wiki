@@ -17,3 +17,7 @@ https://material.angular.io/components/expansion/overview
 
 Cart Designing. <br>
 https://demos.wijmo.com/5/Angular2/ShoppingCart/ShoppingCart/#/store
+
+Shopping Cart page. <br>
+https://www.w3schools.com/howto/howto_css_checkout_form.asp <br>
+Full credits of shopping cart page to W3Schools
